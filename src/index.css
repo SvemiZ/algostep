@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+    font-family: "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom subtle scrollbars for desktop app feel */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.65);
+}
+
+/* Code editor & highlight styling */
+.code-font {
+  font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, "Courier New", monospace;
+}
+
+/* Highlight.js dark theme (One Dark inspired) */
+.hljs {
+  color: #e2e8f0;
+  background: #0f172a;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal,
+.hljs-section,
+.hljs-link {
+  color: #c084fc;
+}
+.hljs-built_in,
+.hljs-type {
+  color: #38bdf8;
+}
+.hljs-number,
+.hljs-meta {
+  color: #fb923c;
+}
+.hljs-string,
+.hljs-attr {
+  color: #4ade80;
+}
+.hljs-comment,
+.hljs-quote {
+  color: #64748b;
+  font-style: italic;
+}
+.hljs-title,
+.hljs-title\.function_ {
+  color: #60a5fa;
+}
+.hljs-params,
+.hljs-variable {
+  color: #f1f5f9;
+}
